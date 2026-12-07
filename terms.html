@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EasyStudio Uploader Policies</title>
+<style>
+/* VOICE: plain, formal legal memo
+   IDEA: a well-set policy document, black on white
+   PICTURE: none; clear headings and numbered sections
+   COLOUR and TYPE: white, ink, one rule grey / system sans
+   LAYOUT: one column, tab links for Terms and Privacy */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111416);--ink:light-dark(#15181b,#eceff2);--mute:light-dark(#5d6670,#9aa4ae);--line:light-dark(#e2e5e8,#2a3036)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px) 64px}
+h1{font-size:clamp(28px,4vw,38px);line-height:1.1;margin:0 0 6px}
+h2{font-size:22px;margin:36px 0 8px}h3{font-size:17px;margin:22px 0 4px}
+p,li{margin:0 0 10px}.mute{color:var(--mute);font-size:14px}
+nav{display:flex;gap:8px;margin:22px 0 8px;flex-wrap:wrap}
+nav a{padding:10px 16px;border:1px solid var(--line);border-radius:99px;color:inherit;text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{border-top:1px solid var(--line);margin-top:20px;padding-top:4px}
+.ko{border-left:3px solid var(--line);padding-left:14px;margin-top:28px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>EasyStudio Uploader</h1>
+<p class="mute">Operated by EasyStudio (이지스튜디오) · Effective December 7, 2026 · Contact: <a href="mailto:easyleestudio@naver.com">easyleestudio@naver.com</a></p>
+<nav><a href="#terms" id="t-terms">Terms of Service</a><a href="#privacy" id="t-privacy">Privacy Policy</a></nav>
+
+<section id="terms">
+<h2>Terms of Service</h2>
+<h3>1. The service</h3>
+<p>EasyStudio Uploader ("the App") is a desktop tool used by EasyStudio to publish its own photos and videos to its own social media accounts, including TikTok, Instagram and YouTube. The App runs on EasyStudio's own computer and is not offered to the public.</p>
+<h3>2. Accounts</h3>
+<p>Only accounts owned or managed by EasyStudio are connected to the App. Each account is connected through the platform's official login and authorization flow, and access can be withdrawn at any time from the App or from the platform's account settings.</p>
+<h3>3. Content</h3>
+<p>All content published through the App is original content created or licensed by EasyStudio. EasyStudio is responsible for the content it publishes and for complying with the terms and community guidelines of each platform, including the TikTok Terms of Service and Community Guidelines.</p>
+<h3>4. Third-party platforms</h3>
+<p>The App uses official platform APIs (TikTok Content Posting API, Instagram Platform API, YouTube Data API). Use of those platforms remains subject to their own terms. The App is not affiliated with or endorsed by TikTok, Meta or Google.</p>
+<h3>5. Availability and changes</h3>
+<p>The App is provided as is. EasyStudio may change or discontinue the App at any time and may update these terms by publishing a new version on this page.</p>
+<h3>6. Contact</h3>
+<p>Questions about these terms: <a href="mailto:easyleestudio@naver.com">easyleestudio@naver.com</a></p>
+<div class="ko">
+<h3>이용약관 (요약)</h3>
+<p>EasyStudio Uploader는 이지스튜디오가 자체 제작한 사진·영상을 이지스튜디오 소유의 SNS 계정(TikTok, Instagram, YouTube)에 게시하기 위해 자체 컴퓨터에서 사용하는 도구이며, 일반에 제공되지 않습니다. 각 계정은 플랫폼 공식 인증으로만 연결되고 언제든 해제할 수 있습니다. 게시 콘텐츠와 각 플랫폼 약관 준수에 대한 책임은 이지스튜디오에 있습니다. 본 앱은 TikTok, Meta, Google과 제휴 관계가 아닙니다.</p>
+</div>
+</section>
+
+<section id="privacy">
+<h2>Privacy Policy</h2>
+<h3>1. What data the App accesses</h3>
+<ul>
+<li><b>TikTok:</b> basic profile information of the connected account (open ID, display name, avatar) and permission to publish videos to that account (scopes <code>user.info.basic</code>, <code>video.publish</code>).</li>
+<li><b>Instagram / YouTube:</b> the connected account's ID and name, and permission to publish media to that account.</li>
+<li><b>Files:</b> photos and videos that EasyStudio places in its local upload folder.</li>
+</ul>
+<h3>2. How the data is used</h3>
+<p>Data is used only to show which account is connected and to upload the content that EasyStudio selects, with the caption it writes. The App does not read followers, messages, comments or viewing data, and does not use data for advertising or profiling.</p>
+<h3>3. Storage and security</h3>
+<p>Access tokens and settings are stored only on EasyStudio's own computer, in a file readable only by its user account. No App server stores user data. During an Instagram upload, a single selected file is made available at a temporary random address so the platform can fetch it; the address is closed when the upload ends.</p>
+<h3>4. Sharing</h3>
+<p>Content and captions are sent only to the platform the user chose (TikTok, Instagram or YouTube). Optional caption drafting may send the user's short content description to an AI text service (Anthropic) if EasyStudio enables it. No data is sold or shared with anyone else.</p>
+<h3>5. Retention and deletion</h3>
+<p>Tokens are kept until the account is disconnected in the App, which deletes them from the computer. Access can also be revoked at any time in TikTok under Settings and privacy › Security › Apps and services. Published posts remain on the platform until deleted there.</p>
+<h3>6. Children</h3>
+<p>The App is not directed to children and is used only by EasyStudio.</p>
+<h3>7. Contact</h3>
+<p>Privacy questions or requests: <a href="mailto:easyleestudio@naver.com">easyleestudio@naver.com</a></p>
+<div class="ko">
+<h3>개인정보처리방침 (요약)</h3>
+<p>앱은 연결된 계정의 기본 프로필(ID·이름·프로필 사진)과 게시 권한만 사용하며, 이지스튜디오가 선택한 콘텐츠를 업로드하는 데에만 씁니다. 토큰과 설정은 이지스튜디오 컴퓨터에만 저장되고 별도 서버에 보관하지 않습니다. 콘텐츠는 사용자가 선택한 플랫폼으로만 전송되며 판매·제3자 제공하지 않습니다. 앱에서 계정 연결을 해제하면 토큰이 삭제됩니다. 문의: easyleestudio@naver.com</p>
+</div>
+</section>
+<p class="mute" style="margin-top:36px">Last updated December 7, 2026.</p>
+</main>
+<script>
+{
+const sync=()=>{const h=(location.hash==="#privacy"||location.pathname.endsWith("privacy.html"))?"privacy":"terms";
+ document.getElementById("t-terms").classList.toggle("on",h==="terms");
+ document.getElementById("t-privacy").classList.toggle("on",h==="privacy");
+ if(location.hash||location.pathname.endsWith("privacy.html")){const el=document.getElementById(h);if(el)el.scrollIntoView();}};
+addEventListener("hashchange",sync);sync();
+}
+</script>
+</body>
+</html>
